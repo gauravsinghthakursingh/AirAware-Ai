@@ -1,0 +1,6 @@
+{
+  "name": "AirAware AI",
+  "description": "Intelligent Winter Smog & Urban Pollution Assistant providing real-time air quality monitoring, Gemini-powered daily routines, indoor air filtration guidance, and environmental impact simulation.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
